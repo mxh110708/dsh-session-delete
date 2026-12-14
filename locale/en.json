@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Permanent Session Delete",
+    "description": "Adds a native 'Delete conversation' action to the session context menu for both active and archived conversations, cleaning up local session files and updating the sidebar immediately.",
+    "detail": "docs/DETAIL.md"
+  }
+}
